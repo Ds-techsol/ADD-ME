@@ -1,8 +1,0 @@
-{
-  "appId": "com.dsttech.addme",
-  "appName": "ADD ME",
-  "webDir": "dist",
-  "server": {
-    "androidScheme": "https"
-  }
-}
